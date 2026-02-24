@@ -1,0 +1,7 @@
+{
+  "name": "Organizador de pelada 1",
+  "description": "Uma plataforma moderna e completa para organizar jogos de futebol amador, com controle de jogadores, estatísticas, financeiro e gestão administrativa.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
